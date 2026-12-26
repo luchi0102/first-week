@@ -1,0 +1,36 @@
+{
+  "project": "星河优选智能客服",
+  "generated_at": "2026-12-26 19:34:56",
+  "embedding_model": "bge-small-zh-v1.5",
+  "chroma_collection": "xinghe_customer_service",
+  "chunk_size": 320,
+  "chunk_overlap": 48,
+  "document_count": 8,
+  "chunk_count": 33,
+  "dimension": 512,
+  "documents": [
+    "01_订单与支付.md",
+    "02_配送与物流.md",
+    "03_退换货与退款.md",
+    "04_商品质量与保修.md",
+    "05_会员积分与优惠券.md",
+    "06_发票与电子凭证.md",
+    "07_账户安全与隐私.md",
+    "08_人工服务与投诉.md"
+  ],
+  "chunks_per_document": {
+    "01_订单与支付.md": 5,
+    "02_配送与物流.md": 4,
+    "03_退换货与退款.md": 4,
+    "04_商品质量与保修.md": 4,
+    "05_会员积分与优惠券.md": 4,
+    "06_发票与电子凭证.md": 4,
+    "07_账户安全与隐私.md": 4,
+    "08_人工服务与投诉.md": 4
+  },
+  "metadata_entries": 396,
+  "elapsed_seconds": 3.71,
+  "collection": "xinghe_customer_service",
+  "chroma_dir": "C:\\Users\\du\\Desktop\\生产实习\\智能客服系统\\data\\chroma",
+  "vector_dimension": 512
+}
