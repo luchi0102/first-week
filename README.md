@@ -14,7 +14,7 @@
 | 1、**Streamlit 前端主页面**（截图一张） | 星河优选智能客服主页面（含 RAG 在线状态、客服知识 KPI、示例问题、聊天输入框） | [01_streamlit前端主页面.png](docs/screenshots/01_streamlit前端主页面.png) |
 | 2、**RAG 知识库对话记录**（截图一张） | 持久化 RAG 对话记录页面：3 轮真实问答、检索依据、相似度、耗时 | [02_RAG知识库对话记录.png](docs/screenshots/02_RAG知识库对话记录.png) |
 | 3、**向量知识库 embedding_metadata 数据**（截图一张） | 实时只读查询 Chroma SQLite 的 `embedding_metadata` 表：33 条向量、396 行元数据、12 个字段 | [03_向量知识库embedding_metadata数据.png](docs/screenshots/03_向量知识库embedding_metadata数据.png) |
-| **提交 Git 仓库地址** | 仓库已按提交规范整理，初始化本地 Git 后推送即可获得地址 | [提交说明](提交说明.md) |
+| **提交 Git 仓库地址** | 已推送至 GitHub `main` 分支：<https://github.com/luchi0102/first-week> | [提交说明](提交说明.md) |
 
 ### 作业截图 2：RAG 知识库对话记录
 
@@ -237,16 +237,15 @@ ChromaDB 的持久化库 `data/chroma/chroma.sqlite3` 中，`embeddings` 保存�
 
 ## 十、Git 仓库与提交
 
-本项目目录已按 Git 规范准备：`.gitignore` 排除 `.venv/`、`models/`、`.env`、缓存与日志。若本机已安装 Git，可在项目根目录执行：
+Git 仓库地址：**<https://github.com/luchi0102/first-week>**（公开仓库，默认分支 `main`）。
 
 ```powershell
-git status
+git clone https://github.com/luchi0102/first-week.git
+cd first-week
 git log --oneline -3
-git remote add origin <你的 GitHub / Gitee 仓库地址>
-git push -u origin main
 ```
 
-然后把仓库地址填入 [提交说明.md](提交说明.md) 的「Git 仓库地址」位置即可提交。详细清单、截图校验值和提交注意事项见该说明。
+仓库中的 `.gitignore` 已排除 `.venv/`、`models/`、`.env`、缓存与日志；Git 仓库包含源码、知识库、预构建 Chroma 数据、对话记录、三张截图与文档。详细清单、截图校验值和提交注意事项见 [提交说明.md](提交说明.md)。
 
 ## 十一、说明与边界
 
